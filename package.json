@@ -1,0 +1,24 @@
+{
+  "name": "hola-mundo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "type": "modules",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nadia5129/hola-mundo.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/nadia5129/hola-mundo/issues"
+  },
+  "homepage": "https://github.com/nadia5129/hola-mundo#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
